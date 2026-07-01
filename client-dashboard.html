@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0A1628">
+  <title>Patient Portal — Stackly VitalCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/premium.css">
+  <link rel="stylesheet" href="css/healthcare.css">
+</head>
+<body class="dashboard-page dashboard-page--client premium-theme">
+
+  <div class="dashboard-backdrop" data-dash-backdrop aria-hidden="true"></div>
+
+  <div class="dashboard-shell">
+    <aside class="dashboard-sidebar-pro" data-dash-sidebar id="dash-sidebar" aria-label="Patient sidebar">
+      <div class="dashboard-sidebar-pro__logo">
+        <a href="index.html"><img class="dashboard-sidebar-pro__logo-img" src="images/stackly-healthcare.webp" alt="Stackly VitalCare" width="180" height="40"></a>
+      </div>
+      <div class="dashboard-sidebar-pro__profile">
+        <div class="dashboard-sidebar-pro__avatar" data-dash-avatar aria-hidden="true">PT</div>
+        <div>
+          <strong class="dashboard-sidebar-pro__profile-name" data-dash-user-name>Patient</strong>
+          <span class="dashboard-sidebar-pro__profile-email" data-dash-user-email>patient@email.com</span>
+        </div>
+      </div>
+      <p class="dashboard-sidebar-pro__console-label">Patient portal</p>
+      <ul class="dashboard-nav-pro">
+        <li><a href="#dash-overview" class="dashboard-sidebar-pro__link is-active" data-dash-nav>Overview</a></li>
+        <li><a href="#dash-appointments" class="dashboard-sidebar-pro__link" data-dash-nav>My Appointments</a></li>
+        <li><a href="#dash-records" class="dashboard-sidebar-pro__link" data-dash-nav>Health Records</a></li>
+        <li><a href="#dash-messages" class="dashboard-sidebar-pro__link" data-dash-nav>Messages</a></li>
+        <li><a href="#dash-favorites" class="dashboard-sidebar-pro__link" data-dash-nav>Saved Services</a></li>
+        <li><a href="login.html" data-dash-signout>Logout</a></li>
+      </ul>
+    </aside>
+
+    <div class="dashboard-main-pro" data-dash-main>
+      <button type="button" class="dash-sidebar-toggle" data-dash-sidebar-toggle aria-expanded="false" aria-controls="dash-sidebar">☰ Menu</button>
+
+      <section id="dash-overview" class="dash-section" data-dash-section aria-labelledby="dash-overview-title">
+        <div class="dashboard-top">
+          <div>
+            <h1 id="dash-overview-title" data-dash-greeting>Welcome, Patient.</h1>
+            <p class="dashboard-top__sub">Manage your appointments, health records, and care team from your VitalCare portal — Bangalore</p>
+          </div>
+          <a class="btn btn--primary" href="404.html">Visit</a>
+        </div>
+
+        <div class="dash-stat-grid">
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">Upcoming appointments</span>
+            <span class="dash-stat-card__value">2</span>
+            <span class="dash-stat-card__hint">Next: Thu 10:30am</span>
+          </div>
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">Completed visits</span>
+            <span class="dash-stat-card__value">9</span>
+            <span class="dash-stat-card__hint">Since Jan 2026</span>
+          </div>
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">Unread messages</span>
+            <span class="dash-stat-card__value">3</span>
+            <span class="dash-stat-card__hint">From care team</span>
+          </div>
+        </div>
+
+        <div class="dash-quick-grid">
+          <div class="dash-quick-card">
+            <strong>Your care team</strong>
+            <p>Dr. Elena Ruiz assigned to your upcoming telehealth follow-up on Jun 26</p>
+          </div>
+          <div class="dash-quick-card">
+            <strong>Lab results</strong>
+            <p>Metabolic panel reviewed · all values within normal range · no action needed</p>
+          </div>
+          <div class="dash-quick-card">
+            <strong>Prescription refill</strong>
+            <p>Lisinopril 10mg ready for pickup at Denver Central Pharmacy</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="dash-appointments" class="dash-section" data-dash-section aria-labelledby="dash-appointments-title">
+        <header class="dash-section__head">
+          <h2 id="dash-appointments-title">My appointments</h2>
+          <p>Upcoming visits and telehealth sessions with your VitalCare providers in Bangalore.</p>
+        </header>
+
+        <div class="dashboard-panel">
+          <div class="dashboard-panel__head">Upcoming</div>
+          <div class="dashboard-panel__body dashboard-panel__body--scroll">
+            <table class="data-table">
+              <thead><tr><th>Date</th><th>Time</th><th>Provider</th><th>Service</th><th>Location</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>Thu, Jun 26</td><td>10:30 AM</td><td>Dr. Elena Ruiz</td><td>Telehealth follow-up</td><td>Video visit</td><td><span class="status-badge status-badge--confirmed">Confirmed</span></td></tr>
+                <tr><td>Mon, Jul 7</td><td>2:00 PM</td><td>NP Sarah Walsh</td><td>Annual wellness</td><td>Cherry Creek clinic</td><td><span class="status-badge status-badge--pending">Pending</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="dashboard-panel">
+          <div class="dashboard-panel__head">Past visits</div>
+          <div class="dashboard-panel__body dashboard-panel__body--scroll">
+            <table class="data-table">
+              <thead><tr><th>Date</th><th>Provider</th><th>Service</th><th>Summary</th></tr></thead>
+              <tbody>
+                <tr><td>Jun 12, 2026</td><td>Dr. Michael Chen</td><td>Primary care</td><td>Annual physical · vitals normal</td></tr>
+                <tr><td>May 28, 2026</td><td>Dr. Elena Ruiz</td><td>Telehealth</td><td>Medication review · dosage adjusted</td></tr>
+                <tr><td>May 14, 2026</td><td>NP Sarah Walsh</td><td>Lab review</td><td>Metabolic panel discussed · no concerns</td></tr>
+                <tr><td>Apr 22, 2026</td><td>Dr. Aisha Patel</td><td>Urgent care</td><td>Respiratory symptoms · resolved</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="dash-records" class="dash-section" data-dash-section aria-labelledby="dash-records-title">
+        <header class="dash-section__head">
+          <h2 id="dash-records-title">Health records</h2>
+          <p>Secure access to your vitals, lab results, immunizations, and care summaries.</p>
+        </header>
+
+        <div class="dashboard-panel">
+          <div class="dashboard-panel__head">Recent records</div>
+          <div class="dashboard-panel__body dashboard-panel__body--scroll">
+            <table class="data-table">
+              <thead><tr><th>Date</th><th>Type</th><th>Provider</th><th>Document</th></tr></thead>
+              <tbody>
+                <tr><td>Jun 12, 2026</td><td>Visit summary</td><td>Dr. Michael Chen</td><td>Annual physical report</td></tr>
+                <tr><td>Jun 10, 2026</td><td>Lab results</td><td>Quest Diagnostics</td><td>Comprehensive metabolic panel</td></tr>
+                <tr><td>May 28, 2026</td><td>Prescription</td><td>Dr. Elena Ruiz</td><td>Lisinopril 10mg · 90-day supply</td></tr>
+                <tr><td>May 14, 2026</td><td>Immunization</td><td>NP Sarah Walsh</td><td>Influenza vaccine · 2025–26 season</td></tr>
+                <tr><td>Apr 22, 2026</td><td>Visit summary</td><td>Dr. Aisha Patel</td><td>Urgent care encounter notes</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="dash-messages" class="dash-section" data-dash-section aria-labelledby="dash-messages-title">
+        <header class="dash-section__head">
+          <h2 id="dash-messages-title">Messages</h2>
+          <p>Secure messaging with your care team — responses typically within 24 hours.</p>
+        </header>
+
+        <div class="dashboard-panel">
+          <div class="dashboard-panel__head">Inbox</div>
+          <div class="dashboard-panel__body dashboard-panel__body--scroll">
+            <table class="data-table">
+              <thead><tr><th>From</th><th>Subject</th><th>Date</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>Dr. Elena Ruiz</td><td>Follow-up lab results available</td><td>Jun 27</td><td><span class="status-badge status-badge--pending">Unread</span></td></tr>
+                <tr><td>NP Sarah Walsh</td><td>Wellness visit preparation</td><td>Jun 25</td><td><span class="status-badge status-badge--pending">Unread</span></td></tr>
+                <tr><td>VitalCare Pharmacy</td><td>Prescription ready for pickup</td><td>Jun 24</td><td><span class="status-badge status-badge--pending">Unread</span></td></tr>
+                <tr><td>Dr. Michael Chen</td><td>Annual physical summary</td><td>Jun 12</td><td><span class="status-badge status-badge--confirmed">Read</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="dash-favorites" class="dash-section" data-dash-section aria-labelledby="dash-favorites-title">
+        <header class="dash-section__head">
+          <h2 id="dash-favorites-title">Saved services</h2>
+          <p>Bookmark care services to rebook quickly on your next visit.</p>
+        </header>
+
+        <div class="dash-favorites-grid">
+          <article class="dash-favorite-card">
+            <h3>Telehealth consultation</h3>
+            <p>Video visits with licensed clinicians · same-day availability · from $85</p>
+            <span class="dash-favorite-card__tag">Most booked</span>
+          </article>
+          <article class="dash-favorite-card">
+            <h3>Annual wellness exam</h3>
+            <p>Comprehensive physical with preventive screenings · from $195</p>
+            <span class="dash-favorite-card__tag">Preventive</span>
+          </article>
+          <article class="dash-favorite-card">
+            <h3>Chronic care management</h3>
+            <p>Ongoing support for diabetes, hypertension, and heart health · from $120/mo</p>
+            <span class="dash-favorite-card__tag">Chronic care</span>
+          </article>
+          <article class="dash-favorite-card">
+            <h3>Remote patient monitoring</h3>
+            <p>Connected devices with clinician review · vitals tracking · from $45/mo</p>
+            <span class="dash-favorite-card__tag">RPM</span>
+          </article>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0A1628">
+  <title>Admin Dashboard — Stackly VitalCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/premium.css">
+  <link rel="stylesheet" href="css/healthcare.css">
+</head>
+<body class="dashboard-page dashboard-page--admin premium-theme">
+
+  <div class="dashboard-backdrop" data-dash-backdrop aria-hidden="true"></div>
+
+  <div class="dashboard-shell">
+    <aside class="dashboard-sidebar-pro" data-dash-sidebar id="dash-sidebar" aria-label="Admin sidebar">
+      <div class="dashboard-sidebar-pro__logo">
+        <a href="index.html"><img class="dashboard-sidebar-pro__logo-img" src="images/stackly-healthcare.webp" alt="Stackly VitalCare" width="180" height="40"></a>
+      </div>
+      <div class="dashboard-sidebar-pro__profile">
+        <div class="dashboard-sidebar-pro__avatar" data-dash-avatar>VC</div>
+        <div>
+          <strong class="dashboard-sidebar-pro__profile-name" data-dash-user-name>Admin</strong>
+          <span class="dashboard-sidebar-pro__profile-email" data-dash-user-email>ops@vitalcare.com</span>
+        </div>
+      </div>
+      <p class="dashboard-sidebar-pro__console-label" data-dash-org-label>Admin console</p>
+      <ul class="dashboard-nav-pro">
+        <li><a href="#dash-overview" class="dashboard-sidebar-pro__link is-active" data-dash-nav>Overview</a></li>
+        <li><a href="#dash-appointments" class="dashboard-sidebar-pro__link" data-dash-nav>Appointments</a></li>
+        <li><a href="#dash-patients" class="dashboard-sidebar-pro__link" data-dash-nav>Patients</a></li>
+        <li><a href="#dash-analytics" class="dashboard-sidebar-pro__link" data-dash-nav>Analytics</a></li>
+        <li><a href="#dash-billing" class="dashboard-sidebar-pro__link" data-dash-nav>Billing</a></li>
+        <li><a href="login.html" data-dash-signout>Logout</a></li>
+      </ul>
+    </aside>
+
+    <div class="dashboard-main-pro" data-dash-main>
+      <button type="button" class="dash-sidebar-toggle" data-dash-sidebar-toggle aria-expanded="false" aria-controls="dash-sidebar">☰ Menu</button>
+
+      <section id="dash-overview" class="dash-section" data-dash-section aria-labelledby="dash-overview-title">
+        <div class="dashboard-top">
+          <div>
+            <h1 id="dash-overview-title">Clinical operations dashboard</h1>
+            <p class="dashboard-top__sub" data-dash-greeting>Welcome back. Today's care network status at a glance — Bangalore.</p>
+          </div>
+        </div>
+
+        <div class="admin-stat-grid">
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">Today's appointments</span>
+            <span class="dash-stat-card__value">47</span>
+          </div>
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">Revenue (MTD)</span>
+            <span class="dash-stat-card__value">$186K</span>
+          </div>
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">Patient satisfaction</span>
+            <span class="dash-stat-card__value">96%</span>
+          </div>
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">New patients</span>
+            <span class="dash-stat-card__value">12</span>
+          </div>
+        </div>
+
+        <div class="dashboard-panel dash-chart-panel">
+          <div class="dashboard-panel__head">Weekly consultation revenue</div>
+          <div class="dashboard-panel__body dash-chart-panel__body">
+            <canvas id="admin-chart-revenue" aria-label="Weekly consultation revenue chart"></canvas>
+          </div>
+        </div>
+
+        <div class="dash-quick-grid">
+          <div class="dash-quick-card">
+            <strong>Today's schedule</strong>
+            <p>32 telehealth · 11 in-clinic · 4 home visits across Bangalore metro</p>
+          </div>
+          <div class="dash-quick-card">
+            <strong>Care team on duty</strong>
+            <p>18 clinicians active · 6 NPs · 4 PCPs · 8 specialists on call</p>
+          </div>
+          <div class="dash-quick-card">
+            <strong>Platform health</strong>
+            <p>All systems operational · EHR sync 99.9% · avg. wait time 4 min</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="dash-appointments" class="dash-section" data-dash-section aria-labelledby="dash-appointments-title">
+        <header class="dash-section__head">
+          <h2 id="dash-appointments-title">Appointments</h2>
+          <p>Manage today's visits, telehealth sessions, and follow-up scheduling across VitalCare clinics.</p>
+        </header>
+
+        <div class="dash-stat-grid dash-stat-grid--compact">
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">In progress</span>
+            <span class="dash-stat-card__value">8</span>
+          </div>
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">Scheduled</span>
+            <span class="dash-stat-card__value">39</span>
+          </div>
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">Awaiting intake</span>
+            <span class="dash-stat-card__value">5</span>
+          </div>
+        </div>
+
+        <div class="dashboard-panel">
+          <div class="dashboard-panel__head">Today's appointments</div>
+          <div class="dashboard-panel__body dashboard-panel__body--scroll">
+            <table class="data-table">
+              <thead><tr><th>Appt ID</th><th>Patient</th><th>Provider</th><th>Type</th><th>Location</th><th>Status</th><th>Actions</th></tr></thead>
+              <tbody>
+                <tr><td>VC-4821</td><td>Maria Santos</td><td>Dr. Elena Ruiz</td><td>Telehealth</td><td>Denver, CO</td><td><span class="status-badge status-badge--confirmed">In session</span></td><td><a href="#">View</a></td></tr>
+                <tr><td>VC-4820</td><td>James Hartley</td><td>Dr. Michael Chen</td><td>Primary care</td><td>Cherry Creek</td><td><span class="status-badge status-badge--pending">Check-in</span></td><td><a href="#">View</a></td></tr>
+                <tr><td>VC-4819</td><td>Lisa Nguyen</td><td>NP Sarah Walsh</td><td>Follow-up</td><td>LoDo clinic</td><td><span class="status-badge status-badge--confirmed">Complete</span></td><td><a href="#">View</a></td></tr>
+                <tr><td>VC-4818</td><td>Carlos Mendez</td><td>Dr. Aisha Patel</td><td>Chronic care</td><td>Telehealth</td><td><span class="status-badge status-badge--confirmed">Scheduled</span></td><td><a href="#">View</a></td></tr>
+                <tr><td>VC-4817</td><td>Rachel Kim</td><td>Dr. Elena Ruiz</td><td>Wellness</td><td>Highlands</td><td><span class="status-badge status-badge--pending">Intake</span></td><td><a href="#">View</a></td></tr>
+                <tr><td>VC-4816</td><td>Tom Bradley</td><td>NP Sarah Walsh</td><td>Lab review</td><td>Denver, CO</td><td><span class="status-badge status-badge--confirmed">Confirmed</span></td><td><a href="#">View</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="dash-patients" class="dash-section" data-dash-section aria-labelledby="dash-patients-title">
+        <header class="dash-section__head">
+          <h2 id="dash-patients-title">Patients</h2>
+          <p>Active patient roster, care plans, and enrollment across the Bangalore metro network.</p>
+        </header>
+
+        <div class="dashboard-panel">
+          <div class="dashboard-panel__head">Active patients</div>
+          <div class="dashboard-panel__body dashboard-panel__body--scroll">
+            <table class="data-table">
+              <thead><tr><th>Name</th><th>MRN</th><th>Primary provider</th><th>Care plan</th><th>Last visit</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>Maria Santos</td><td>MRN-10482</td><td>Dr. Elena Ruiz</td><td>Diabetes management</td><td>Jun 28</td><td><span class="status-badge status-badge--confirmed">Active</span></td></tr>
+                <tr><td>James Hartley</td><td>MRN-10391</td><td>Dr. Michael Chen</td><td>Preventive care</td><td>Jun 27</td><td><span class="status-badge status-badge--confirmed">Active</span></td></tr>
+                <tr><td>Lisa Nguyen</td><td>MRN-10274</td><td>NP Sarah Walsh</td><td>Hypertension</td><td>Jun 26</td><td><span class="status-badge status-badge--confirmed">Active</span></td></tr>
+                <tr><td>Carlos Mendez</td><td>MRN-10158</td><td>Dr. Aisha Patel</td><td>Chronic pain</td><td>Jun 25</td><td><span class="status-badge status-badge--pending">Review due</span></td></tr>
+                <tr><td>Rachel Kim</td><td>MRN-10042</td><td>Dr. Elena Ruiz</td><td>Women's health</td><td>Jun 24</td><td><span class="status-badge status-badge--confirmed">Active</span></td></tr>
+                <tr><td>Tom Bradley</td><td>MRN-09987</td><td>NP Sarah Walsh</td><td>Cardiac monitoring</td><td>Jun 22</td><td><span class="status-badge status-badge--confirmed">Active</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="dash-quick-grid">
+          <div class="dash-quick-card">
+            <strong>Enrollment this month</strong>
+            <p>48 new patients onboarded · 92% completed digital intake</p>
+          </div>
+          <div class="dash-quick-card">
+            <strong>Care gaps closed</strong>
+            <p>127 preventive screenings completed · 34 overdue labs resolved</p>
+          </div>
+          <div class="dash-quick-card">
+            <strong>Remote monitoring</strong>
+            <p>214 patients on RPM · avg. vitals compliance 89%</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="dash-analytics" class="dash-section" data-dash-section aria-labelledby="dash-analytics-title">
+        <header class="dash-section__head">
+          <h2 id="dash-analytics-title">Analytics</h2>
+          <p>Population health metrics, visit trends, and clinical outcomes for the VitalCare network.</p>
+        </header>
+
+        <div class="dash-stat-grid dash-stat-grid--compact">
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">Telehealth adoption</span>
+            <span class="dash-stat-card__value">68%</span>
+          </div>
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">Avg. visit duration</span>
+            <span class="dash-stat-card__value">22 min</span>
+          </div>
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">No-show rate</span>
+            <span class="dash-stat-card__value">4.2%</span>
+          </div>
+          <div class="dash-stat-card">
+            <span class="dash-stat-card__label">Referral completion</span>
+            <span class="dash-stat-card__value">91%</span>
+          </div>
+        </div>
+
+        <div class="dash-quick-grid">
+          <div class="dash-quick-card">
+            <strong>Top visit reasons</strong>
+            <p>Primary care 38% · Chronic management 24% · Mental health 18% · Urgent care 12%</p>
+          </div>
+          <div class="dash-quick-card">
+            <strong>Bangalore metro growth</strong>
+            <p>Patient volume up 14% QoQ · Cherry Creek and LoDo highest demand</p>
+          </div>
+          <div class="dash-quick-card">
+            <strong>Outcome highlights</strong>
+            <p>A1C improvement in 78% of diabetic patients · BP control at 84%</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="dash-billing" class="dash-section" data-dash-section aria-labelledby="dash-billing-title">
+        <header class="dash-section__head">
+          <h2 id="dash-billing-title">Billing</h2>
+          <p>Claims, invoices, and insurance processing for completed visits and services.</p>
+        </header>
+
+        <div class="dashboard-panel">
+          <div class="dashboard-panel__head">Recent claims</div>
+          <div class="dashboard-panel__body dashboard-panel__body--scroll">
+            <table class="data-table">
+              <thead><tr><th>Invoice</th><th>Patient</th><th>Service</th><th>Amount</th><th>Date</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>#INV-2841</td><td>Maria Santos</td><td>Telehealth consult</td><td>$185</td><td>Jun 28</td><td><span class="status-badge status-badge--pending">Pending</span></td></tr>
+                <tr><td>#INV-2840</td><td>James Hartley</td><td>Annual physical</td><td>$320</td><td>Jun 27</td><td><span class="status-badge status-badge--confirmed">Paid</span></td></tr>
+                <tr><td>#INV-2839</td><td>Lisa Nguyen</td><td>Lab panel</td><td>$142</td><td>Jun 26</td><td><span class="status-badge status-badge--confirmed">Paid</span></td></tr>
+                <tr><td>#INV-2838</td><td>Carlos Mendez</td><td>Chronic care mgmt</td><td>$275</td><td>Jun 25</td><td><span class="status-badge status-badge--confirmed">Paid</span></td></tr>
+                <tr><td>#INV-2837</td><td>Rachel Kim</td><td>Wellness visit</td><td>$198</td><td>Jun 24</td><td><span class="status-badge status-badge--pending">Processing</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="dash-quick-grid">
+          <div class="dash-quick-card">
+            <strong>Collection rate</strong>
+            <p>94% of claims paid within 30 days · avg. reimbursement 18 days</p>
+          </div>
+          <div class="dash-quick-card">
+            <strong>Insurance mix</strong>
+            <p>Commercial 52% · Medicare 28% · Medicaid 14% · Self-pay 6%</p>
+          </div>
+          <div class="dash-quick-card">
+            <strong>Outstanding AR</strong>
+            <p>$24,800 pending · 12 claims in review with payers</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stackly VitalCare — Digital healthcare platform for telemedicine, patient portals, remote monitoring, and secure care coordination in Bangalore, India.">
+  <meta name="theme-color" content="#0A1628">
+  <title>Stackly VitalCare — Digital Healthcare Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/premium.css">
+  <link rel="stylesheet" href="css/healthcare.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css">
+</head>
+<body class="page-home page-hero-overlay premium-theme">
+
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader__stage">
+      <div class="preloader__ring" aria-hidden="true"><span class="preloader__ring-arc"></span></div>
+      <img class="preloader__logo" src="images/stackly-healthcare.webp" alt="Stackly VitalCare" width="220" height="48" decoding="async">
+      <div class="preloader__progress" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span class="preloader__progress-fill"></span>
+      </div>
+      <p class="preloader__tagline" data-boot-messages="Loading care platform…|Securing patient records…|Connecting clinicians…|Welcome to VitalCare">Loading care platform…</p>
+    </div>
+  </div>
+
+  <header class="site-header site-header--pro" id="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="logo logo--pro" href="index.html" aria-label="Stackly VitalCare home">
+        <img class="logo__img" src="images/stackly-healthcare.webp" alt="Stackly VitalCare" width="200" height="44" decoding="async">
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-wrap" aria-label="Open menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <div class="site-header__nav-wrap" id="nav-wrap">
+        <div class="site-header__nav-inner">
+          <nav class="site-header__nav" aria-label="Main navigation">
+            <ul class="nav-list">
+              <li><a class="nav-link is-active" href="index.html" data-nav-file="index.html">Home</a></li>
+              <li><a class="nav-link" href="about.html" data-nav-file="about.html">About</a></li>
+              <li><a class="nav-link" href="services.html" data-nav-file="services.html">Services</a></li>
+              <li><a class="nav-link" href="blog.html" data-nav-file="blog.html">Blog</a></li>
+              <li><a class="nav-link" href="contact.html" data-nav-file="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <div class="site-header__actions">
+            <a class="btn btn--nav-login" href="login.html" data-nav-file="login.html">Login</a>
+            <a class="btn btn--nav-register" href="register.html">Sign up</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <section class="hero-premium hero-premium--video hero-premium--health hero-premium--centered" id="hero" aria-labelledby="hero-title">
+      <div class="hero-premium__media" aria-hidden="true">
+        <video class="hero-premium__video" autoplay muted loop playsinline preload="auto">
+          <source src="images/Digital-health-hero-video.mp4" type="video/mp4">
+        </video>
+        <img class="hero-premium__poster"  alt="" width="1920" height="1080" decoding="async">
+        <div class="hero-premium__overlay"></div>
+        <div class="hero-premium__glow hero-premium__glow--1"></div>
+        <div class="hero-premium__glow hero-premium__glow--2"></div>
+      </div>
+      <div class="container hero-premium__layout hero-premium__layout--center hero-health-hero__layout">
+        <div class="hero-premium__content hero-premium__content--center hero-health-hero__content" data-aos="fade-up">
+          <span class="hero-premium__kicker">Digital health platform</span>
+          <h1 id="hero-title">Connected <span class="hero-premium__accent hero-rotate" data-hero-rotate data-hero-words="Virtual|Remote|Chronic|Preventive">Virtual</span> care<br>for every patient journey</h1>
+          <p class="hero-premium__lead lead">Book visits, monitor vitals at home, and message your care team—on one HIPAA-ready platform built for clinics, patients, and care coordinators.</p>
+          <div class="hero-premium__actions">
+            <a class="btn btn--primary" href="404.html">Book a consultation</a>
+            <a class="btn btn--outline-light" href="404.html">Explore programs</a>
+          </div>
+          <ul class="hero-premium__brands" aria-label="Platform trust markers">
+            <li class="hero-premium__brand-pill">HIPAA-ready</li>
+            <li class="hero-premium__brand-pill">Licensed clinicians</li>
+            <li class="hero-premium__brand-pill">Encrypted records</li>
+            <li class="hero-premium__brand-pill">Same-day visits</li>
+          </ul>
+          <div class="hero-health-stats hero-health-stats--center" data-hero-stats data-aos="fade-up" data-aos-delay="100">
+            <div class="hero-health-stats__item">
+              <span class="hero-health-stats__value"><span class="stat-counter" data-target="50" data-format="kplus">0</span></span>
+              <span class="hero-health-stats__label">Patients served</span>
+            </div>
+            <div class="hero-health-stats__item">
+              <span class="hero-health-stats__value"><span class="stat-counter" data-target="15" data-format="plus">0</span></span>
+              <span class="hero-health-stats__label">Min avg wait</span>
+            </div>
+            <div class="hero-health-stats__item">
+              <span class="hero-health-stats__value"><span class="stat-counter" data-target="4.9" data-format="decimal" data-decimals="1">0</span></span>
+              <span class="hero-health-stats__label">Patient rating</span>
+            </div>
+          </div>
+        </div>
+        <aside class="hero-vitals-strip glass-card" data-hero-telemetry data-aos="fade-up" data-aos-delay="200" aria-label="Live vitals preview">
+          <div class="hero-vitals-strip__session">
+            <img class="hero-vitals-strip__avatar" src="images/about-nina.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div>
+              <strong>Dr. Elena Vasquez</strong>
+              <span>Video follow-up · Cardiology</span>
+            </div>
+            <span class="hero-vitals-strip__live"><span class="hero-vitals-strip__dot" aria-hidden="true"></span> Live</span>
+          </div>
+          <dl class="hero-vitals-strip__grid">
+            <div><dt>HR</dt><dd><span data-telemetry="hr">72</span> <small>bpm</small></dd></div>
+            <div><dt>SpO₂</dt><dd><span data-telemetry="spo2">98</span><small>%</small></dd></div>
+            <div><dt>BP</dt><dd><span data-telemetry="bp">120/78</span></dd></div>
+            <div><dt>Temp</dt><dd><span data-telemetry="temp">98.2</span><small>°F</small></dd></div>
+          </dl>
+          <div class="hero-vitals-strip__footer">
+            <span data-telemetry="coords">Bangalore, India</span>
+            <span data-telemetry="clock">00:00:00 MST</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="care-signal-rail" aria-hidden="true">
+      <div class="care-signal-rail__track">
+        <span>Telemedicine visits</span><span>Remote patient monitoring</span><span>Care coordination</span><span>Secure health records</span><span>Chronic care management</span><span>Wellness programs</span><span>Patient portal</span><span>Diagnostics hub</span><span>Clinical messaging</span><span>Care team alerts</span>
+        <span>Telemedicine visits</span><span>Remote patient monitoring</span><span>Care coordination</span><span>Secure health records</span><span>Chronic care management</span><span>Wellness programs</span><span>Patient portal</span><span>Diagnostics hub</span><span>Clinical messaging</span><span>Care team alerts</span>
+      </div>
+    </div>
+
+    <div class="trust-strip" aria-label="Trust indicators">
+      <div class="container">
+        <ul class="trust-strip__list">
+          <li class="trust-strip__item"><strong>HIPAA-ready</strong> infrastructure</li>
+          <li class="trust-strip__item"><strong>4.9★</strong> patient rating</li>
+          <li class="trust-strip__item"><strong>50K+</strong> patients served</li>
+          <li class="trust-strip__item"><strong>&lt;15 min</strong> avg wait</li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="section section--dark" id="featured">
+      <div class="container split-layout">
+        <div class="split-layout__image" data-aos="fade-right">
+          <img src="images/digital-health-about.webp" alt="Stackly VitalCare platform dashboard showing patient vitals and care timeline" width="900" height="680" loading="lazy" decoding="async">
+        </div>
+        <div data-aos="fade-left">
+          <p class="section__kicker">Platform spotlight</p>
+          <h2 class="section__title">One console for every touchpoint in the care journey</h2>
+          <p class="split-layout__lead">Stackly VitalCare unifies scheduling, video visits, RPM device feeds, and encrypted records—so clinicians see the full picture without switching systems.</p>
+          <ul class="checklist">
+            <li>Unified patient timeline across visits and devices</li>
+            <li>Role-based access for clinicians, coordinators, and patients</li>
+            <li>Real-time alerts when vitals drift outside thresholds</li>
+            <li>Audit-ready logs for compliance reviews</li>
+          </ul>
+          <div class="split-layout__actions">
+            <a class="btn btn--primary" href="404.html">See platform features</a>
+            <a class="btn btn--outline-light" href="404.html">Request a demo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="section section--dark section--menu-preview" id="services-preview">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="section__kicker" data-aos="fade-up">Care programs</p>
+          <h2 class="section__title" data-aos="fade-up" data-aos-delay="100">Services built for modern care delivery</h2>
+          <p class="section__lead" data-aos="fade-up" data-aos-delay="150">Filter by program type to preview how Vital Meridian supports each stage of the patient journey.</p>
+        </header>
+        <div class="menu-filter-bar" data-aos="fade-up">
+          <div class="menu-filter-shell glass-card">
+            <p class="menu-filter-shell__label">Browse by program</p>
+            <div class="menu-tabs" data-menu-filter role="tablist" aria-label="Filter services">
+              <button type="button" class="menu-tab is-active" data-menu-tab="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="menu-tab" data-menu-tab="telehealth" role="tab" aria-selected="false">Telehealth</button>
+              <button type="button" class="menu-tab" data-menu-tab="monitoring" role="tab" aria-selected="false">Monitoring</button>
+              <button type="button" class="menu-tab" data-menu-tab="diagnostics" role="tab" aria-selected="false">Diagnostics</button>
+              <button type="button" class="menu-tab" data-menu-tab="wellness" role="tab" aria-selected="false">Wellness</button>
+            </div>
+          </div>
+        </div>
+        <div class="dish-grid" data-menu-board data-aos="fade-up">
+          <article class="dish-card glass-card menu-item" data-category="telehealth">
+            <div class="dish-card__image dish-card__image--empty">
+              <img src="images/video-telehealth.webp" alt="Video telehealth consultation" width="600" height="450" loading="lazy" decoding="async">
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta"><h3 class="dish-card__name">Video Telehealth</h3><span class="dish-card__price">Same-day</span></div>
+              <p class="dish-card__desc">Secure HD visits with licensed clinicians, e-prescriptions, and visit summaries in your portal.</p>
+            </div>
+          </article>
+          <article class="dish-card glass-card menu-item" data-category="monitoring">
+            <div class="dish-card__image dish-card__image--empty">
+              <img src="images/Remote-Patient-Monitoring.webp" alt="Remote patient monitoring dashboard" width="600" height="450" loading="lazy" decoding="async">
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta"><h3 class="dish-card__name">Remote Monitoring</h3><span class="dish-card__price">RPM</span></div>
+              <p class="dish-card__desc">Connected devices stream vitals to care teams with threshold alerts and trend analysis.</p>
+            </div>
+          </article>
+          <article class="dish-card glass-card menu-item" data-category="diagnostics">
+            <div class="dish-card__image dish-card__image--empty">
+              <img src="images/diagnostic hub.webp" alt="Digital diagnostics workflow" width="600" height="450" loading="lazy" decoding="async">
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta"><h3 class="dish-card__name">Diagnostics Hub</h3><span class="dish-card__price">Lab + imaging</span></div>
+              <p class="dish-card__desc">Order labs, review results, and share imaging reports—all within the patient record.</p>
+            </div>
+          </article>
+          <article class="dish-card glass-card menu-item" data-category="wellness">
+            <div class="dish-card__image dish-card__image--empty">
+              <img src="images/wellness-program.webp" alt="Wellness and preventive care program" width="600" height="450" loading="lazy" decoding="async">
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta"><h3 class="dish-card__name">Wellness Programs</h3><span class="dish-card__price">Preventive</span></div>
+              <p class="dish-card__desc">Guided plans for nutrition, movement, and stress—with coach check-ins and progress tracking.</p>
+            </div>
+          </article>
+          <article class="dish-card glass-card menu-item" data-category="telehealth">
+            <div class="dish-card__image dish-card__image--empty">
+              <img src="images/care-coordination.webp" alt="Care coordination workflow" width="600" height="450" loading="lazy" decoding="async">
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta"><h3 class="dish-card__name">Care Coordination</h3><span class="dish-card__price">Multi-specialty</span></div>
+              <p class="dish-card__desc">Shared care plans, referral tracking, and secure messaging across your care team.</p>
+            </div>
+          </article>
+          <article class="dish-card glass-card menu-item" data-category="monitoring">
+            <div class="dish-card__image dish-card__image--empty">
+              <img src="images/patient-portal.webp" alt="Patient portal and secure health records" width="600" height="450" loading="lazy" decoding="async">
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta"><h3 class="dish-card__name">Patient Portal</h3><span class="dish-card__price">Encrypted</span></div>
+              <p class="dish-card__desc">Access records, message your care team, and manage appointments from any device.</p>
+            </div>
+          </article>
+        </div>
+        <div class="section-cta__actions" data-aos="fade-up">
+          <a class="btn btn--primary" href="404.html">Full service catalog</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--canvas" id="why-us">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="section__kicker" data-aos="fade-up">Why Stackly VitalCare</p>
+          <h2 class="section__title" data-aos="fade-up" data-aos-delay="100">Why health systems choose Stackly VitalCare</h2>
+          <p class="section__lead" data-aos="fade-up" data-aos-delay="150">Clinical-grade infrastructure, human-centered design, and compliance built in from day one.</p>
+        </header>
+        <div class="why-grid">
+          <article class="why-card glass-card" data-aos="fade-up">
+            <span class="why-card__icon" aria-hidden="true">◆</span>
+            <h3>HIPAA-ready by design</h3>
+            <p>Encrypted records, role-based access, and audit trails that support compliance reviews without extra tooling.</p>
+          </article>
+          <article class="why-card glass-card" data-aos="fade-up" data-aos-delay="50">
+            <span class="why-card__icon" aria-hidden="true">◇</span>
+            <h3>Licensed clinician network</h3>
+            <p>Board-certified providers across primary care, chronic disease, and behavioral health—available when patients need them.</p>
+          </article>
+          <article class="why-card glass-card" data-aos="fade-up" data-aos-delay="100">
+            <span class="why-card__icon" aria-hidden="true">○</span>
+            <h3>Continuous vitals stream</h3>
+            <p>RPM devices feed real-time data to care teams with smart alerts—so intervention happens before escalation.</p>
+          </article>
+          <article class="why-card glass-card" data-aos="fade-up" data-aos-delay="150">
+            <span class="why-card__icon" aria-hidden="true">★</span>
+            <h3>Care that scales</h3>
+            <p>From solo practices to regional networks—one platform that grows with your patient volume and program mix.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="stats">
+      <div class="container">
+        <div class="stats-band" data-aos="fade-up">
+          <div class="stat-item">
+            <span class="stat-item__value"><span class="stat-counter" data-target="6" data-format="plus">0</span></span>
+            <span class="stat-item__label">Years operating</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value"><span class="stat-counter" data-target="52000" data-format="kplus">0</span></span>
+            <span class="stat-item__label">Patients served</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value"><span class="stat-counter" data-target="180" data-format="plus">0</span></span>
+            <span class="stat-item__label">Clinicians on network</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value"><span class="stat-counter" data-target="4.9" data-format="decimal" data-decimals="1">0</span></span>
+            <span class="stat-item__label">Patient rating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark section--testimonials" id="testimonials">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="section__kicker" data-aos="fade-up">Patient voices</p>
+          <h2 class="section__title" data-aos="fade-up" data-aos-delay="100">What our patients say</h2>
+          <p class="section__lead" data-aos="fade-up" data-aos-delay="150">Real stories from people who found continuity, clarity, and care through stackly VitalCare .</p>
+        </header>
+        <div class="testimonial-slider testimonial-slider--home glass-card" data-testimonial-slider data-aos="fade-up" aria-label="Patient testimonials">
+          <button type="button" class="testimonial-slider__arrow testimonial-slider__arrow--prev" data-testimonial-prev aria-label="Previous testimonial">&#8249;</button>
+          <div class="testimonial-track">
+            <div class="testimonial-slides" data-testimonial-track>
+              <article class="testimonial-slide testimonial-slide--premium" aria-hidden="false">
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote class="testimonial-quote">After my diabetes diagnosis, VitalCare's RPM kit and weekly check-ins kept me stable. My A1C dropped without a single ER visit—and I always knew who to message.</blockquote>
+                <footer class="testimonial-head">
+                  <span class="testimonial-avatar" aria-hidden="true">MR</span>
+                  <div class="testimonial-meta"><strong>Maria Rodriguez</strong><span>Chronic care patient · Banglore, India</span></div>
+                </footer>
+              </article>
+              <article class="testimonial-slide testimonial-slide--premium" aria-hidden="true">
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote class="testimonial-quote">I booked a same-day telehealth visit at lunch and had my prescription sent before I returned to work. The portal makes follow-up feel effortless.</blockquote>
+                <footer class="testimonial-head">
+                  <span class="testimonial-avatar" aria-hidden="true">JT</span>
+                  <div class="testimonial-meta"><strong>James Turner</strong><span>Telehealth patient · Hyderabad, India</span></div>
+                </footer>
+              </article>
+              <article class="testimonial-slide testimonial-slide--premium" aria-hidden="true">
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote class="testimonial-quote">Our clinic adopted Stackly VitalCare for care coordination—referrals that used to take weeks now close in days. Patients notice the difference.</blockquote>
+                <footer class="testimonial-head">
+                  <span class="testimonial-avatar" aria-hidden="true">LP</span>
+                  <div class="testimonial-meta"><strong>Dr. Lisa Park</strong><span>Medical Director · Summit Health Partners</span></div>
+                </footer>
+              </article>
+            </div>
+          </div>
+          <button type="button" class="testimonial-slider__arrow testimonial-slider__arrow--next" data-testimonial-next aria-label="Next testimonial">&#8250;</button>
+          <div class="testimonial-dots" data-testimonial-dots role="tablist" aria-label="Testimonial pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream section--pricing" id="pricing">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="section__kicker" data-aos="fade-up">Care plans</p>
+          <h2 class="section__title" data-aos="fade-up" data-aos-delay="100">Transparent pricing for every patient journey</h2>
+          <p class="section__lead" data-aos="fade-up" data-aos-delay="150">Flexible tiers for individuals, chronic care programs, and clinic networks—insurance accepted on most plans.</p>
+        </header>
+        <div class="pricing-grid">
+          <article class="pricing-card" data-aos="fade-up">
+            <div class="pricing-card__head">
+              <p class="pricing-card__tier">Essential</p>
+              <h3 class="pricing-card__name">Virtual visits</h3>
+              <p class="pricing-card__desc">Same-day telehealth and secure portal access for everyday care needs.</p>
+            </div>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount">$49</span>
+              <span class="pricing-card__period">per visit</span>
+            </div>
+            <ul class="pricing-card__features checklist">
+              <li>Licensed Colorado clinicians</li>
+              <li>Video or async messaging visits</li>
+              <li>Patient portal &amp; prescriptions</li>
+              <li>Encrypted health records</li>
+            </ul>
+            <a class="btn btn--outline-dark pricing-card__cta" href="404.html">Get started</a>
+          </article>
+          <article class="pricing-card pricing-card--featured" data-aos="fade-up" data-aos-delay="50">
+            <span class="pricing-card__badge">Most popular</span>
+            <div class="pricing-card__head">
+              <p class="pricing-card__tier">Care Plus</p>
+              <h3 class="pricing-card__name">Chronic care program</h3>
+              <p class="pricing-card__desc">RPM devices, care team messaging, and guided plans for ongoing conditions.</p>
+            </div>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount">$89</span>
+              <span class="pricing-card__period">/ month</span>
+            </div>
+            <ul class="pricing-card__features checklist">
+              <li>Everything in Essential</li>
+              <li>RPM kit &amp; vitals monitoring</li>
+              <li>Weekly nurse check-ins</li>
+              <li>Care coordinator messaging</li>
+              <li>Insurance verification included</li>
+            </ul>
+            <a class="btn btn--primary pricing-card__cta" href="404.html">Start Care Plus</a>
+          </article>
+          <article class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="pricing-card__head">
+              <p class="pricing-card__tier">Clinic</p>
+              <h3 class="pricing-card__name">Enterprise network</h3>
+              <p class="pricing-card__desc">Multi-site deployment with EHR integration, analytics, and dedicated support.</p>
+            </div>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount">Custom</span>
+              <span class="pricing-card__period">annual contract</span>
+            </div>
+            <ul class="pricing-card__features checklist">
+              <li>Unlimited clinician seats</li>
+              <li>EHR &amp; billing integrations</li>
+              <li>Population health dashboards</li>
+              <li>HIPAA BAA &amp; SLA support</li>
+              <li>Onboarding &amp; staff training</li>
+            </ul>
+            <a class="btn btn--outline-dark pricing-card__cta" href="404.html">Talk to partnerships</a>
+          </article>
+        </div>
+        <p class="pricing-note" data-aos="fade-up">Prices reflect typical self-pay rates. Copays and coverage vary by plan—our team verifies benefits before your first visit.</p>
+      </div>
+    </section>
+
+    <section class="section section--dark section--gallery-preview" id="gallery-preview">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="section__kicker" data-aos="fade-up">Platform gallery</p>
+          <h2 class="section__title" data-aos="fade-up" data-aos-delay="100">Inside the Vital Meridian console</h2>
+          <p class="section__lead" data-aos="fade-up" data-aos-delay="150">Patient portal, clinician dashboards, and RPM views from the Stackly VitalCare platform.</p>
+        </header>
+        <div class="gallery-showcase" data-aos="fade-up">
+          <a class="gallery-showcase__item gallery-showcase__item--hero" href="404.html">
+            <img src="images/care-hub.webp" alt="Main care coordination dashboard" width="900" height="700" loading="lazy" decoding="async">
+            <span class="gallery-showcase__caption"><strong>Care hub</strong><span>Bangalore, India</span></span>
+          </a>
+          <a class="gallery-showcase__item" href="404.html">
+            <img src="images/patient-portal.webp" alt="Patient portal appointment view" width="600" height="600" loading="lazy" decoding="async">
+            <span class="gallery-showcase__caption"><strong>Patient portal</strong><span>Appointments</span></span>
+          </a>
+          <a class="gallery-showcase__item" href="404.html">
+            <img src="images/Remote-Patient-Monitoring.webp" alt="Remote monitoring vitals chart" width="600" height="600" loading="lazy" decoding="async">
+            <span class="gallery-showcase__caption"><strong>RPM</strong><span>Vitals stream</span></span>
+          </a>
+          <a class="gallery-showcase__item gallery-showcase__item--tall" href="404.html">
+            <img src="images/video-telehealth.webp" alt="Telehealth video visit interface" width="600" height="800" loading="lazy" decoding="async">
+            <span class="gallery-showcase__caption"><strong>Telehealth</strong><span>Video visit</span></span>
+          </a>
+          <a class="gallery-showcase__item gallery-showcase__item--tall" href="404.html">
+            <img src="images/health-records.webp" alt="Secure health records viewer" width="600" height="800" loading="lazy" decoding="async">
+            <span class="gallery-showcase__caption"><strong>Records</strong><span>Encrypted EHR</span></span>
+          </a>
+          <a class="gallery-showcase__item" href="404.html">
+            <img src="images/care-coordination.webp" alt="Care team messaging" width="600" height="600" loading="lazy" decoding="async">
+            <span class="gallery-showcase__caption"><strong>Coordination</strong><span>Care team</span></span>
+          </a>
+          <a class="gallery-showcase__item" href="404.html">
+            <img src="images/wellness-program.webp" alt="Wellness program tracker" width="600" height="600" loading="lazy" decoding="async">
+            <span class="gallery-showcase__caption"><strong>Wellness</strong><span>Programs</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="blog-preview">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="section__kicker" data-aos="fade-up">Health insights</p>
+          <h2 class="section__title" data-aos="fade-up" data-aos-delay="100">Stories from the care network</h2>
+          <p class="section__lead" data-aos="fade-up" data-aos-delay="150">Clinical perspectives, platform guides, and wellness tips from the VitalCare team.</p>
+        </header>
+        <div class="blog-grid">
+          <article class="blog-card glass-card" data-aos="fade-up">
+            <div class="blog-card__thumb"><img src="images/Remote-Patient-Monitoring.webp" alt="Remote monitoring article" width="600" height="375" loading="lazy" decoding="async"></div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta">Remote care · Jan 18, 2026</p>
+              <h3><a href="404.html">How RPM reduces readmissions for heart failure patients</a></h3>
+              <p>Connected scales and blood pressure cuffs give care teams early warning—before symptoms escalate.</p>
+              <a class="blog-card__cta" href="404.html">Read more →</a>
+            </div>
+          </article>
+          <article class="blog-card glass-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="blog-card__thumb"><img src="images/video-telehealth.webp" alt="Telehealth article" width="600" height="375" loading="lazy" decoding="async"></div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta">Telehealth · Dec 30, 2025</p>
+              <h3><a href="404.html">Designing telehealth visits patients actually want to attend</a></h3>
+              <p>Shorter waits, clear prep instructions, and portal follow-up—the UX patterns that improve adherence.</p>
+              <a class="blog-card__cta" href="404.html">Read more →</a>
+            </div>
+          </article>
+          <article class="blog-card glass-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="blog-card__thumb"><img src="images/wellness-program.webp" alt="Wellness article" width="600" height="375" loading="lazy" decoding="async"></div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta">Wellness · Dec 12, 2025</p>
+              <h3><a href="404.html">Preventive care programs that stick: a coordinator's playbook</a></h3>
+              <p>From onboarding to milestone celebrations—how guided wellness plans sustain engagement over months.</p>
+              <a class="blog-card__cta" href="404.html">Read more →</a>
+            </div>
+          </article>
+        </div>
+        <div class="section-cta__actions" data-aos="fade-up">
+          <a class="btn btn--primary" href="404.html">Read all articles</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="reserve-cta">
+      <div class="container">
+        <div class="cta-band" data-aos="fade-up">
+          <h2>Ready to modernize your care delivery?</h2>
+          <p>Book a consultation with our clinical partnerships team—we'll map your programs to the VitalCare platform within one business day.</p>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary btn--lg" href="404.html">Book a consultation</a>
+            <a class="btn btn--outline-light btn--lg" href="404.html">Explore services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="newsletter">
+      <div class="container">
+        <div class="cta-band cta-band--newsletter glass-card" data-aos="fade-up">
+          <h2>Join the Stackly VitalCare brief</h2>
+          <p>Care delivery insights, platform updates, and clinical workflows—monthly, no spam.</p>
+          <form id="newsletter-form" class="cta-band__form form" data-validate action="#" method="post" novalidate>
+            <div class="form-field cta-band__field">
+              <label for="newsletter-email" class="visually-hidden">Email address</label>
+              <div class="cta-band__controls">
+                <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="Enter your mail" required>
+                <button type="submit" class="btn btn--on-accent">Subscribe</button>
+              </div>
+              <span class="field-error">Enter a valid email address.</span>
+            </div>
+          </form>
+          <p class="cta-band__success is-hidden" id="newsletter-success" role="status">Thank you—you're on the list. Redirecting…</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-premium footer-premium--pro" id="site-footer">
+    <div class="container footer-premium__grid">
+      <div class="footer-brand">
+        <a class="logo logo--pro" href="index.html" aria-label="Stackly VitalCare home">
+          <img class="logo__img" src="images/stackly-healthcare.webp" alt="Stackly VitalCare" width="200" height="44" decoding="async">
+        </a>
+        <p>Stackly VitalCare — digital healthcare platform for telemedicine, remote monitoring, and coordinated care from Bangalore, India.</p>
+        <div class="footer-social">
+          <a href="404.html" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 110 2.881 1.44 1.44 0 010-2.881z"/></svg></a>
+          <a href="404.html" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="404.html" aria-label="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="404.html" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="404.html">Telehealth</a></li>
+          <li><a href="404.html">Remote monitoring</a></li>
+          <li><a href="404.html">Care coordination</a></li>
+          <li><a href="404.html">Patient portal</a></li>
+          <li><a href="404.html">Wellness programs</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <address class="footer-contact__addr">
+          <p class="footer-contact__row">
+            <span class="footer-contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+            <a href="404.html">care@stackly.com</a>
+          </p>
+          <p class="footer-contact__row">
+            <span class="footer-contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <a href="404.html">+91-9876543210</a>
+          </p>
+          <p class="footer-contact__row">
+            <span class="footer-contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span>Bangalore, India</span>
+          </p>
+          <p class="footer-contact__row">
+            <span class="footer-contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+            <span>Mon–Fri 7am–8pm · Sat 9am–2pm MST</span>
+          </p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="container footer-bar__inner">
+        <p>&copy; <span data-year>2026</span> Stackly VitalCare. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
