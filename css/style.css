@@ -823,6 +823,23 @@ input[type="password"]::-internal-reveal-password-button,
   font-weight: 600;
 }
 
+.auth-form__forgot-link {
+  margin: -0.25rem 0 1.15rem;
+  text-align: right;
+  font-size: 0.85rem;
+}
+
+.auth-form__forgot-link a {
+  color: var(--color-accent);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.auth-form__forgot-link a:hover {
+  color: #5DD4BE;
+  text-decoration: underline;
+}
+
 .form-success.is-hidden,
 .is-hidden {
   display: none !important;
@@ -2971,12 +2988,15 @@ span.testimonial-avatar {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
+  font-family: inherit;
   font-size: 0.85rem;
   color: var(--color-muted);
   background: none;
   border: none;
   cursor: pointer;
   padding: 0;
+  text-decoration: none;
+  transition: color var(--transition);
 }
 
 .auth-form__go-back-btn:hover {

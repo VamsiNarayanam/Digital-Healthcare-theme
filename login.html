@@ -93,12 +93,13 @@
             <input id="login-password" name="password" type="password" required minlength="8" placeholder="At least 8 characters" autocomplete="current-password">
             <span class="field-error">Use at least 8 characters.</span>
           </div>
+          <p class="auth-form__forgot-link"><a href="404.html">Forgot password?</a></p>
 
           <button type="submit" class="btn btn--primary btn--block">Sign in</button>
           <p id="login-success" class="form-success form-success--center is-hidden" role="status" aria-live="polite">Login successful. Redirecting to your dashboard in 3 seconds…</p>
           <p class="auth-form__footer-link">No account? <a href="register.html">Create one</a></p>
           <div class="auth-form__go-back">
-            <button type="button" class="auth-form__go-back-btn" data-go-back aria-label="Go back"><span>← Go back</span></button>
+            <a class="auth-form__go-back-btn" href="index.html" aria-label="Go back to home"><span>← Go back</span></a>
           </div>
         </form>
       </div>
